@@ -1,0 +1,13 @@
+services:
+  bot:
+    build: .
+    container_name: simple-bot
+    restart: unless-stopped
+    depends_on:
+    #  db:
+    #    condition: service_healthy
+    #environment:
+
+    #volumes:
+
+#volumes:
